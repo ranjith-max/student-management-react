@@ -1,0 +1,55 @@
+.staff-login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef2f7;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.staff-login-box {
+  background: white;
+  padding: 40px 45px;
+  width: 340px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.staff-login-box h2 {
+  margin-bottom: 25px;
+}
+
+.staff-login-box label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+.staff-login-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd3df;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.staff-login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #4d8cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.staff-login-box button:hover {
+  background: #336be8;
+}

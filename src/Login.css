@@ -1,0 +1,36 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f5f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-box {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+.login-box h2 {
+  margin: 20px 0;
+}
+
+.login-link {
+  display: block;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  background: #4d8cff;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.login-link:hover {
+  background: #336be8;
+}

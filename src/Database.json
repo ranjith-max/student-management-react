@@ -1,0 +1,136 @@
+{
+  "students": [
+    {
+      "id": "3388",
+      "name": "praveen",
+      "gender": "male",
+      "age": "45",
+      "dob": "23/09/2005",
+      "contactnumber": "2742872846824",
+      "email": "praveen@gmail.com",
+      "address": "salem,tamilnadu",
+      "parentname": "rajasekar",
+      "parentnumber": "38161486194"
+    },
+    {
+      "id": "1a2b",
+      "name": "Arun Kumar",
+      "gender": "Male",
+      "age": "16",
+      "dob": "2009-03-12",
+      "contactnumber": "9876543210",
+      "email": "arun.kumar@example.com",
+      "address": "Chennai, Tamil Nadu",
+      "parentname": "Kumar",
+      "parentnumber": "9876501234"
+    },
+    {
+      "id": "2b3c",
+      "name": "Sahana R",
+      "gender": "Female",
+      "age": "15",
+      "dob": "2010-06-21",
+      "contactnumber": "9876512345",
+      "email": "sahana.r@example.com",
+      "address": "Coimbatore, Tamil Nadu",
+      "parentname": "Ramesh",
+      "parentnumber": "9988776655"
+    },
+    {
+      "id": "3c4d",
+      "name": "Vignesh M",
+      "gender": "Male",
+      "age": "17",
+      "dob": "2008-11-04",
+      "contactnumber": "9123456780",
+      "email": "vignesh.m@example.com",
+      "address": "Madurai, Tamil Nadu",
+      "parentname": "Murugan",
+      "parentnumber": "9445566778"
+    },
+    {
+      "id": "4d5e",
+      "name": "Priya S",
+      "gender": "Female",
+      "age": "16",
+      "dob": "2009-02-18",
+      "contactnumber": "9012345678",
+      "email": "priya.s@example.com",
+      "address": "Trichy, Tamil Nadu",
+      "parentname": "Sivakumar",
+      "parentnumber": "9445566123"
+    },
+    {
+      "id": "5e6f",
+      "name": "Rahul Raj",
+      "gender": "Male",
+      "age": "14",
+      "dob": "2011-09-10",
+      "contactnumber": "9087654321",
+      "email": "rahul.raj@example.com",
+      "address": "Tirunelveli, Tamil Nadu",
+      "parentname": "Rajendran",
+      "parentnumber": "9887766554"
+    },
+    {
+      "id": "6f7g",
+      "name": "Anitha K",
+      "gender": "Female",
+      "age": "17",
+      "dob": "2008-12-29",
+      "contactnumber": "9098765432",
+      "email": "anitha.k@example.com",
+      "address": "Salem, Tamil Nadu",
+      "parentname": "Kannan",
+      "parentnumber": "9654321876"
+    },
+    {
+      "id": "7g8h",
+      "name": "Manoj V",
+      "gender": "Male",
+      "age": "15",
+      "dob": "2010-04-06",
+      "contactnumber": "9123009876",
+      "email": "manoj.v@example.com",
+      "address": "Erode, Tamil Nadu",
+      "parentname": "Venkatesh",
+      "parentnumber": "9445511223"
+    },
+    {
+      "id": "8h9i",
+      "name": "Deepika R",
+      "gender": "Female",
+      "age": "16",
+      "dob": "2009-08-14",
+      "contactnumber": "9001122334",
+      "email": "deepika.r@example.com",
+      "address": "Vellore, Tamil Nadu",
+      "parentname": "Ravichandran",
+      "parentnumber": "9445598765"
+    },
+    {
+      "id": "9i0j",
+      "name": "Karthik S",
+      "gender": "Male",
+      "age": "18",
+      "dob": "2007-07-01",
+      "contactnumber": "9876001234",
+      "email": "karthik.s@example.com",
+      "address": "Karur, Tamil Nadu",
+      "parentname": "Suresh",
+      "parentnumber": "9876549900"
+    },
+    {
+      "id": "0j1k",
+      "name": "Meena P",
+      "gender": "Female",
+      "age": "15",
+      "dob": "2010-10-22",
+      "contactnumber": "9988006655",
+      "email": "meena.p@example.com",
+      "address": "Puducherry",
+      "parentname": "Prakash",
+      "parentnumber": "9334455667"
+    }
+  ]
+}

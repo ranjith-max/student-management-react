@@ -1,0 +1,179 @@
+.student-wrapper {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+
+.filter-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-box input {
+  width: 60%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+
+.student-card {
+  background: white;
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.15);
+}
+
+.student-card h1 {
+  color: #1b4cff;
+  margin-bottom: 8px;
+}
+
+.student-card p {
+  margin: 4px 0;
+  color: #444;
+}
+
+.student-card button {
+  padding: 10px 18px;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.edit-btn {
+  background: #4d8cff;
+  color: white;
+}
+
+.del-btn {
+  background: #ff4747;
+  color: white;
+}
+
+.student-card button:hover {
+  transform: scale(1.05);
+}
+
+
+.pagnation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+
+.pagnation button {
+  padding: 8px 15px;
+  min-width: 50px;
+  background: #4d8cff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+/* Active Page style */
+.pagnation .active {
+  background: #003dff;
+  font-weight: bold;
+}
+
+/* Disabled buttons */
+.pagnation button:disabled {
+  background: #a6b8ff;
+  cursor: not-allowed;
+}
+
+.pagnation button:hover:not(:disabled) {
+  background: #336be8;
+}
+
+/* ACTION BUTTON AREA */
+.student-card div {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* Buttons inside the card */
+.student-card button {
+  padding: 10px 20px;
+  min-width: auto;        /* important */
+  width: auto;            /* important */
+  flex: 0 0 auto;         /* prevents stretching */
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+
+.edit-btn {
+  background: #4d8cff;
+  color: white;
+}
+
+
+.del-btn {
+  background: #ff4747;
+  color: white;
+}
+
+
+.student-card button:hover {
+  transform: scale(1.05);
+}
+
+.student-card div {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+
+.student-card button {
+  padding: 10px 0;
+  min-width: 90px;         
+  text-align: center;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.edit-btn {
+  background: #4d8cff;
+  color: white;
+}
+
+.del-btn {
+  background: #ff4d4d;
+  color: white;
+}
+
+.student-card button:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,34 @@
+.error-container {
+  text-align: center;
+  padding: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.error-container h1 {
+  font-size: 80px;
+  color: #ff5757;
+}
+
+.error-container h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.error-container p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.error-btn {
+  padding: 12px 20px;
+  background-color: #4d8cff;
+  color: white;
+  border-radius: 8px;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.error-btn:hover {
+  background-color: #336be8;
+}
